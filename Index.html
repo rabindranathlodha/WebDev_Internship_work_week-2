@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | John Doe</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Dev<span>Portfolio</span>.</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact" class="btn-primary pulse">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="subtitle">Welcome to my world</span>
+                    <h1>Hi, I'm <br> John Doe</h1>
+                    <p>A passionate <span>Full Stack Developer</span> crafting beautiful, user-centric web experiences with modern technologies.</p>
+                    <div class="cta-buttons">
+                        <a href="#skills" class="btn-primary">View My Work</a>
+                        <a href="#contact" class="btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="./Images/WhatsApp Image 2025-08-05 at 19.18.00_1c782623.jpg" alt="John Doe Portrait">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="./Images/image.png" alt="Coding Workspace">
+                    </div>
+                    <div class="about-text">
+                        <h3>I build digital solutions.</h3>
+                        <p>With over 3 years of experience in web development, I specialize in building responsive, accessible, and performant web applications. I bridge the gap between engineering and design.</p>
+                        <br>
+                        <p>When I'm not coding, you can find me exploring new tech stacks, contributing to open source, or hiking in the mountains.</p>
+                        
+                        <ul class="stats">
+                            <li>
+                                <strong>15+</strong>
+                                <span>Projects</span>
+                            </li>
+                            <li>
+                                <strong>100%</strong>
+                                <span>Dedication</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">My Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="icon">🎨</div>
+                        <h3>Frontend</h3>
+                        <p>HTML5, CSS3, JavaScript, React.js, Tailwind CSS</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="icon">⚙️</div>
+                        <h3>Backend</h3>
+                        <p>Node.js, Express, Python, MongoDB, MySQL</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="icon">🛠️</div>
+                        <h3>Tools</h3>
+                        <p>Git, GitHub, Docker, AWS, VS Code</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="icon">✨</div>
+                        <h3>Design</h3>
+                        <p>Figma, Adobe XD, UI/UX Principles, Prototyping</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding">
+            <div class="container contact-wrapper">
+                <h2 class="section-title">Let's Connect</h2>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 John Doe. Built with HTML & CSS.</p>
+    </footer>
+
+</body>
+</html>
